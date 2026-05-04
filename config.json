@@ -1,0 +1,8 @@
+{
+  "empresa_id": "Direta Securitizadora S/A",
+  "agente_id": "",
+  "api_url": "https://api.produfly.com/api/v1/registro",
+  "chave_api": "a4eceda3-f9a6-42eb-9fa2-8232916a6f62",
+  "company_token": "a4eceda3-f9a6-42eb-9fa2-8232916a6f62",
+  "anti_tamper_enabled": true
+}
